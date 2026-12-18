@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin SIFAS - Kelola Pengaduan</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR ADMIN -->
+
+    <header class="admin-navbar">
+
+        <div class="admin-profile">
+            <div class="avatar">AC</div>
+
+            <div>
+                <h3>Admin ocang</h3>
+                <p>sifas@kampus.ac.id</p>
+            </div>
+        </div>
+
+        <div class="navbar-actions">
+            <button type="button" id="viewSiteBtn">Lihat Situs</button>
+            <button type="button" id="logoutBtn">Keluar</button>
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- HEADER HALAMAN -->
+
+        <section class="page-header">
+
+            <div>
+                <span class="section-label">
+                    MANAJEMEN PENGADUAN
+                </span>
+
+                <h1>Kelola Pengaduan</h1>
+
+                <p>
+                    Verifikasi, tindak lanjuti, dan perbarui status
+                    pengaduan mahasiswa.
+                </p>
+            </div>
+
+            <button class="export-btn" id="exportBtn">
+                → &nbsp; Ekspor Data
+            </button>
+
+        </section>
+
+
+        <!-- PENCARIAN -->
+
+        <section class="filter-container">
+
+            <div class="search-box">
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Cari nomor tiket, judul, atau mahasiswa..."
+                >
+            </div>
+
+        </section>
+
+
+        <!-- AREA UTAMA ADMIN -->
+
+        <section class="dashboard">
+
+            <!-- PANEL KIRI: DAFTAR LAPORAN -->
+
+            <div class="report-panel">
+
+                <!-- TAB STATUS -->
+
+                <div class="report-tabs">
+
+                    <button class="tab active" data-status="Semua">
+                        Semua <span id="countSemua">5</span>
+                    </button>
+
+                    <button class="tab" data-status="Menunggu">
+                        Menunggu <span id="countMenunggu">0</span>
+                    </button>
+
+                    <button class="tab" data-status="Diproses">
+                        Diproses <span id="countDiproses">0</span>
+                    </button>
+
+                    <button class="tab" data-status="Selesai">
+                        Selesai <span id="countSelesai">0</span>
+                    </button>
+
+                </div>
+
+
+                <!-- DAFTAR CARD DARI JAVASCRIPT -->
+
+                <div class="report-list" id="reportList">
+
+                    <!-- Card laporan akan dibuat oleh JavaScript -->
+
+                </div>
+
+            </div>
+
+
+            <!-- PANEL KANAN: DETAIL LAPORAN -->
+
+            <div class="detail-panel" id="detailPanel">
+
+                <div class="detail-header">
+
+                    <div>
+                        <span class="ticket" id="detailTicket">
+                            PGD-2025-0148
+                        </span>
+
+                        <h2 id="detailTitle">
+                            Proyektor Ruang 3.12 Tidak Berfungsi
+                        </h2>
+                    </div>
+
+                </div>
+
+
+                <div class="detail-content">
+
+                    <!-- GAMBAR LAPORAN -->
+
+                    <div class="report-image" id="detailImage">
+                        <img
+                            id="detailPhoto"
+                            src="../AssetUmum/Proyektor.jpeg"
+                            alt="Foto Proyektor Ruang 3.12"
+                        >
+                    </div>
+
+
+                    <!-- INFORMASI LAPORAN -->
+
+                    <div class="report-info">
+
+                        <div>
+                            <small>Lokasi</small>
+                            <strong id="detailLocation">
+                                Gedung Fakultas Teknik, Ruang 3.12
+                            </strong>
+                        </div>
+
+                        <div>
+                            <small>Kategori</small>
+                            <strong id="detailCategory">
+                                Elektronik
+                            </strong>
+                        </div>
+
+                        <div>
+                            <small>Tanggal</small>
+                            <strong id="detailDate">
+                                12 Mei 2025, 10.24 WIB
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DESKRIPSI -->
+
+                    <div class="description">
+
+                        <h4>DESKRIPSI PENGADUAN</h4>
+
+                        <p id="detailDescription">
+                            Fasilitas yang dilaporkan tidak dapat
+                            berfungsi dengan baik dan mengganggu
+                            kegiatan perkuliahan.
+                        </p>
+
+                    </div>
+
+
+                    <!-- INFORMASI PELAPOR -->
+
+                    <div class="reporter">
+
+                        <div class="reporter-avatar" id="detailInitial">
+                            AP
+                        </div>
+
+                        <div class="reporter-info">
+
+                            <small>INFORMASI PELAPOR</small>
+
+                            <strong id="detailReporter">
+                                Aditya Pratama
+                            </strong>
+
+                            <p id="detailNim">
+                                2204110082 - Teknik Informatika
+                            </p>
+
+                        </div>
+
+                        <button class="email-btn" title="Email Pelapor">
+                            ✉
+                        </button>
+
+                    </div>
+
+
+                    <!-- KONTROL STATUS -->
+
+                    <div class="status-control">
+
+                        <h3>Perbarui Status</h3>
+
+                        <div class="status-options">
+
+                            <button class="status-option" data-value="Menunggu">
+                                <span>◷</span>
+                                Menunggu
+                            </button>
+
+                            <button class="status-option selected" data-value="Diproses">
+                                <span>⚙</span>
+                                Diproses
+                            </button>
+
+                            <button class="status-option" data-value="Selesai">
+                                <span>✓</span>
+                                Selesai
+                            </button>
+
+                        </div>
+
+
+                        <label for="adminNote">
+                            Catatan untuk mahasiswa
+                        </label>
+
+                        <textarea
+                            id="adminNote"
+                            placeholder="Tambahkan catatan perkembangan atau hasil penanganan..."
+                        ></textarea>
+
+
+                        <button class="save-btn" id="saveBtn">
+                            Simpan Perubahan &nbsp; ✓
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- POPUP NOTIFIKASI -->
+
+    <div class="toast" id="toast">
+        <span>✓</span>
+        <p id="toastMessage">Berhasil!</p>
+    </div>
+
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

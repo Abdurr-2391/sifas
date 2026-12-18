@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIFAS - Sistem Informasi Pengaduan</title>
+    <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- PANEL KIRI -->
+    <section class="left-panel">
+
+        <!-- LOGO SIFAS -->
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="../AssetUmum/Logo.png" alt="Logo SIFAS">
+            </div>
+
+            <div class="logo-text">
+                <h2>SIFAS</h2>
+                <p>Sistem Informasi Pengaduan</p>
+            </div>
+        </div>
+
+        <!-- KONTEN UTAMA -->
+        <div class="left-content">
+
+            <div class="badge">
+                <span></span>
+                Portal Administrator
+            </div>
+
+            <h1>
+                <strong>Kelola fasilitas</strong><br>
+                <strong>kampus dengan <span>lebih</span><br>
+                <span>responsif.</span></strong>
+            </h1>
+
+            <p class="description">
+                Pantau setiap pengaduan, koordinasikan tindak lanjut,
+                dan hadirkan lingkungan belajar terbaik bagi seluruh
+                civitas akademika.
+            </p>
+
+            <!-- KARTU FITUR -->
+            <div class="features">
+
+                <!-- FITUR 1 -->
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <img src="../AssetUmum/login-terpusat.png" alt="">
+                    </div>
+
+                    <h4>Informasi Terpusat</h4>
+
+                    <p>
+                        Seluruh laporan tersedia di halaman
+                        Kelola Pengaduan.
+                    </p>
+
+                </div>
+
+                <!-- FITUR 2 -->
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <img src="../AssetUmum/login-realtime.png" alt="">
+                    </div>
+
+                    <h4>Pembaruan Real-time</h4>
+
+                    <p>
+                        Perbarui progres penanganan dengan
+                        cepat.
+                    </p>
+
+                </div>
+
+                <!-- FITUR 3 -->
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <img src="../AssetUmum/login-aman.png" alt="">
+                    </div>
+
+                    <h4>Akses Aman</h4>
+
+                    <p>
+                        Data pengaduan dikelola secara
+                        terlindungi.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER KIRI -->
+        <div class="left-footer">
+            Sistem Informasi Pengaduan Fasilitas Kampus ·
+            UNIVERSITAS ISLAM NEGERI ALAUDDIN MAKASSAR
+        </div>
+
+    </section>
+
+
+    <!-- PANEL KANAN -->
+    <section class="right-panel">
+
+        <!-- KEMBALI KE BERANDA -->
+        <a href="../index.html" class="back-link" id="backHome">
+            <span>←</span> Kembali ke beranda
+        </a>
+
+        <!-- FORM LOGIN -->
+        <div class="login-box">
+
+            <h2>Selamat Datang Kembali</h2>
+
+            <p class="subtitle">
+                Masuk menggunakan akun administrator SIFAS
+                Universitas Islam Negeri Alauddin Makassar.
+            </p>
+
+            <form id="loginForm">
+
+                <!-- EMAIL -->
+                <div class="form-group">
+
+                    <label for="email">
+                        Email atau ID Administrator <span>*</span>
+                    </label>
+
+                    <div class="input-box">
+
+                        <span class="email-icon" aria-hidden="true">✉</span>
+
+                        <input
+                            type="text"
+                            id="email"
+                            placeholder="Masukkan email Administrator"
+                            required
+                        >
+
+                    </div>
+                </div>
+
+
+                <!-- PASSWORD -->
+                <div class="form-group">
+
+                    <label for="password">
+                        Kata Sandi <span>*</span>
+                    </label>
+
+                    <div class="input-box">
+
+                        <img
+                            class="lock-icon"
+                            src="../AssetUmum/login-gembok.png"
+                            alt=""
+                        >
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Masukkan kata sandi"
+                            required
+                        >
+
+                        <button type="button" id="togglePassword">
+                            Lihat
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- TOMBOL LOGIN -->
+                <button type="submit" class="login-button">
+                    Masuk ke Kelola Pengaduan
+                    <span>→</span>
+                </button>
+
+                <p id="message" class="login-message" role="status" aria-live="polite" hidden></p>
+            </form>
+
+        </div>
+
+
+        <!-- BANTUAN AKSES -->
+        <div class="help-access">
+            Mengalami kendala akses?
+            <a href="#" id="contactAdmin">
+                Hubungi Pusat Teknologi Informasi
+            </a>
+        </div>
+
+    </section>
+
+</div>              
+
+<script src="login.js"></script>
+
+</body>
+</html>

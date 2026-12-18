@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Pengaduan - SIFAS</title>
+    <link rel="stylesheet" href="Pengaduan.css">
+    <link rel="stylesheet" href="../layout.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../AssetUmum/logoo.jpg.jpeg" alt="Logo SIFAS">
+                <div class="logo-text">
+                    <h2>SIFAS</h2>
+                    <p>Sistem Informasi Pengaduan</p>
+                </div>
+            </div>
+
+            <button
+                class="nav-toggle"
+                id="navToggle"
+                type="button"
+                aria-label="Buka menu navigasi"
+                aria-expanded="false"
+                aria-controls="primaryNavigation"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="primaryNavigation">
+                <a href="../index.html">Beranda</a>
+                <a href="../Riwayat/riwayat.html">Riwayat</a>
+                <a href="pengaduan.html" class="active">Pengaduan</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="../Login/Login.html" class="btn-login">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <div class="breadcrumb">
+            <a href="#">Beranda</a>
+            <span>›</span>
+            <span>Buat Pengaduan</span>
+        </div>
+
+        <section class="page-heading">
+            <div>
+                <h1>Sampaikan Pengaduan Anda</h1>
+                <p>Berikan informasi selengkap mungkin agar pengaduan dapat ditangani dengan cepat dan tepat.</p>
+            </div>
+
+            <div class="secure-label">
+                ♧ Data Anda aman dan terlindungi
+            </div>
+        </section>
+
+        <div class="content-layout">
+
+            <!-- FORMULIR -->
+            <form id="complaintForm" class="complaint-card">
+
+                <!-- INFORMASI PELAPOR -->
+                <section class="form-section">
+
+                    <div class="section-heading">
+                        <span class="number">1</span>
+                        <div>
+                            <h3>Informasi Pelapor</h3>
+                            <p>Pastikan data diri Anda sudah benar.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap <span>*</span></label>
+                            <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nim">Nomor Induk Mahasiswa (NIM) <span>*</span></label>
+                            <input type="text" id="nim" placeholder="Contoh: 220411100082"
+                                inputmode="numeric" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="fakultas">Fakultas <span>*</span></label>
+                            <select id="fakultas" required>
+                                <option value="">Pilih fakultas</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prodi">Program Studi <span>*</span></label>
+                            <select id="prodi" required disabled>
+                                <option value="">Pilih fakultas terlebih dahulu</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- DETAIL PENGADUAN -->
+                <section class="form-section">
+
+                    <div class="section-heading">
+                        <span class="number">2</span>
+                        <div>
+                            <h3>Detail Pengaduan</h3>
+                            <p>Jelaskan fasilitas yang perlu ditangani.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="gedung">Gedung / Lokasi <span>*</span></label>
+                            <select id="gedung" required>
+                                <option value="">Pilih fakultas terlebih dahulu</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ruangan">Ruangan / Area <span>*</span></label>
+                            <input type="text" id="ruangan"
+                                placeholder="Contoh: Ruang 3.12" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="kategori">Kategori Fasilitas <span>*</span></label>
+                            <select id="kategori" required>
+                                <option value="">Pilih kategori</option>
+                                <option value="Furnitur">Furnitur</option>
+                                <option value="Elektronik">Elektronik</option>
+                                <option value="Kebersihan">Kebersihan</option>
+                                <option value="Infrastruktur">Infrastruktur</option>
+                                <option value="Sanitasi">Sanitasi</option>
+                                <option value="Jaringan Internet">Jaringan Internet</option>
+                                <option value="Fasilitas Umum">Fasilitas Umum</option>
+                                <option value="Lainnya">Lainnya</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="judul">Judul Pengaduan <span>*</span></label>
+                            <input type="text" id="judul"
+                                placeholder="Ringkas permasalahan fasilitas" required>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="deskripsi">Deskripsi Pengaduan <span>*</span></label>
+                            <textarea id="deskripsi" rows="5"
+                                placeholder="Ceritakan detail kondisi fasilitas yang Anda temukan..."
+                                minlength="20" required></textarea>
+                            <small>Minimal 20 karakter. Jelaskan kondisi dan dampak kerusakan.</small>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label>Foto Pendukung <span>*</span></label>
+
+                            <label for="foto" class="upload-area" id="uploadArea">
+                                <span class="camera-icon">▣</span>
+                                <strong>Unggah foto fasilitas</strong>
+                                <span>Tarik dan lepas foto di sini, atau klik untuk memilih</span>
+                            </label>
+
+                            <input type="file" id="foto" accept="image/jpeg,image/png" required hidden>
+
+                            <div id="previewContainer" class="preview-container"></div>
+
+                            <small>Format JPG atau PNG, maksimal 5 MB.</small>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- TOMBOL KIRIM -->
+                <div class="form-footer">
+                    <p>♧ Laporan Anda akan diverifikasi terlebih dahulu.</p>
+                    <button type="submit" class="submit-button">
+                        Kirim Pengaduan <span>➤</span>
+                    </button>
+                </div>
+
+            </form>
+
+            <!-- PANEL KANAN -->
+            <aside class="sidebar">
+
+                <div class="guide-card">
+                    <div class="guide-icon">ⓘ</div>
+                    <h3>Panduan Pengaduan</h3>
+                    <p>Agar laporan cepat ditangani, pastikan informasi yang Anda berikan jelas dan akurat.</p>
+
+                    <ul>
+                        <li>Gunakan judul yang singkat dan spesifik.</li>
+                        <li>Cantumkan lokasi secara lengkap.</li>
+                        <li>Unggah foto yang memperlihatkan kerusakan.</li>
+                        <li>Hindari data pribadi di dalam deskripsi.</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">◷</span>
+                    <div>
+                        <h3>Estimasi Verifikasi</h3>
+                        <p>Pengaduan diverifikasi maksimal dalam <strong>1 × 24 jam kerja.</strong></p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">♧</span>
+                    <div>
+                        <h3>Butuh Bantuan?</h3>
+                        <p>Hubungi Helpdesk Sarana di <strong>(0411) 555-0188.</strong></p>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <section class="footer-contact" aria-labelledby="footerContactTitle">
+            <h2 id="footerContactTitle">Hubungi Kami</h2>
+
+            <div class="footer-contact-list">
+                <div class="footer-contact-item">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="2.5"/>
+                    </svg>
+                    <span>Gedung Rektorat, Lantai 1</span>
+                </div>
+
+                <div class="footer-contact-item">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                        <path d="m3 7 9 6 9-6"/>
+                    </svg>
+                    <span>sifas@kampus.ac.id</span>
+                </div>
+
+                <div class="footer-contact-item">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z"/>
+                    </svg>
+                    <span>(021) 555-0188</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="footer-bottom">
+            <p>© 2026 SIFAS. Universitas Islam Negeri Alauddin Makassar.</p>
+            <p>Dikelola oleh Direktorat Sarana &amp; Prasarana.</p>
+        </div>
+    </footer>
+
+    <div class="success-toast" id="successToast" role="status" aria-live="polite" hidden>
+        <span class="success-toast-icon" aria-hidden="true">✓</span>
+        <span>Laporan berhasil dikirim! Terima kasih atas pengaduan Anda.</span>
+    </div>
+
+    <script src="../navigation.js"></script>
+    <script src="Pengaduan.js"></script>
+</body>
+</html>

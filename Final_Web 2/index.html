@@ -1,0 +1,469 @@
+
+    <!DOCTYPE html>
+    <html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>SIFAS - Sistem Informasi Pengaduan</title>
+
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="layout.css">
+    </head>
+
+    <body>
+
+        <!-- ================= NAVBAR ================= -->
+
+        <header class="navbar">
+            <div class="nav-container">
+
+                <div class="logo">
+                    <img src="AssetUmum/logoo.jpg.jpeg" alt="Logo SIFAS">
+                    <div class="logo-text">
+                        <h2>SIFAS</h2>
+                        <p>Sistem Informasi Pengaduan</p>
+                    </div>
+                </div>
+
+                <button
+                    class="nav-toggle"
+                    id="navToggle"
+                    type="button"
+                    aria-label="Buka menu navigasi"
+                    aria-expanded="false"
+                    aria-controls="primaryNavigation"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav class="nav-menu" id="primaryNavigation">
+                    <a href="index.html" class="active">Beranda</a>
+                    <a href="Riwayat/riwayat.html">Riwayat</a>
+                    <a href="Pengaduan/pengaduan.html">Pengaduan</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <a href="Login/Login.html" class="btn-login">Login</a>
+                </div>
+
+            </div>
+        </header>
+
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        ● 
+                    </span>
+                    
+                    <span class="hero-label2">
+                        Peduli Kampus, Nyaman Bersama
+                    </span>
+
+                    <h1>
+                        Bersama Menjaga
+                        <span>Fasilitas Kampus</span>
+                    </h1>
+
+                    <div class="hero-line"></div>
+
+                    <p>
+                        Sampaikan kendala fasilitas kampus dengan mudah.
+                        Setiap laporan Anda membantu menciptakan lingkungan
+                        belajar yang lebih aman, nyaman, dan berkualitas.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button type="button" class="btn-primary" id="complaintButton">
+                            Buat Pengaduan →
+                        </button>
+
+                        <button class="btn-secondary" id="historyButton">
+                            Lacak Pengaduan ›
+                        </button>
+                    </div>
+
+                    <div class="hero-users">
+                        <div class="user-circles">
+                            <span>AR</span>
+                            <span>NP</span>
+                            <span>DR</span>
+                            <span>+</span>
+                        </div>
+
+                        <div>
+                            <strong>2.400+ mahasiswa</strong>
+                            <p>telah menggunakan SIFAS</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+                    <img src="AssetUmum/Gambar1.jpeg" alt="Gedung Kampus">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= STATISTIK ================= -->
+
+        <section class="statistics">
+            <div class="container stats-container">
+
+                <div class="stat-item">
+                    <img class="stat-icon" src="AssetUmum/total.png" alt="">
+                    <div>
+                        <h2>5</h2>
+                        <p>Total Pengaduan</p>
+                    </div>
+                </div>
+
+                <div class="stat-item">
+                    <img class="stat-icon" src="AssetUmum/menuggu.png" alt="">
+                    <div>
+                        <h2>2</h2>
+                        <p>Menunggu</p>
+                    </div>
+                </div>
+
+                <div class="stat-item">
+                    <img class="stat-icon" src="AssetUmum/proses.png" alt="">
+                    <div>
+                        <h2>2</h2>
+                        <p>Sedang Proses</p>
+                    </div>
+                </div>
+
+                <div class="stat-item">
+                    <img class="stat-icon" src="AssetUmum/selesai.png" alt="">
+                    <div>
+                        <h2>1</h2>
+                        <p>Selesai</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= PENGADUAN TERBARU ================= -->
+
+        <section class="complaints">
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">
+                            PENGADUAN TERKINI
+                        </span>
+
+                        <h2>Pantau Perbaikan di Sekitar Kampus</h2>
+
+                        <p>
+                            Informasi terbaru pengaduan fasilitas
+                            dari seluruh area kampus.
+                        </p>
+                    </div>
+
+                    <button class="btn-outline">
+                        Lihat Semua →
+                    </button>
+
+                </div>
+
+
+                <!-- CARD PENGADUAN -->
+
+                <div class="complaint-grid">
+
+                    <!-- CARD 1 -->
+
+                    <div class="complaint-card">
+
+                        <div class="card-image">
+                            <img src="AssetUmum/Proyektor.jpeg" alt="Proyektor ruang kuliah">
+                        </div>
+
+                        <div class="card-content">
+
+                            <div class="card-top">
+                                <small>PGD-2025-0148</small>
+                                <span class="status processing">
+                                    ⚙ Diproses
+                                </span>
+                            </div>
+
+                            <h3>Proyektor Ruang 3.12 Tidak Berfungsi</h3>
+
+                            <p class="location">
+                                ◉ Gedung Fakultas Teknik, Ruang 3.12
+                            </p>
+
+                            <div class="card-footer">
+                                <span>▢ 12 Mei 2025</span>
+                                <a href="#">Lihat Detail ›</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD 2 -->
+
+                    <div class="complaint-card">
+
+                        <div class="card-image">
+                            <img src="AssetUmum/KeranAir.png" alt="Keran air bocor">
+                        </div>
+
+                        <div class="card-content">
+
+                            <div class="card-top">
+                                <small>PGD-2025-0147</small>
+                                <span class="status waiting">
+                                    ◷ Menunggu
+                                </span>
+                            </div>
+
+                            <h3>Keran Air Toilet Bocor</h3>
+
+                            <p class="location">
+                                ◉ Gedung Perpustakaan, Lantai 2
+                            </p>
+
+                            <div class="card-footer">
+                                <span>▢ 11 Mei 2025</span>
+                                <a href="#">Lihat Detail ›</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD 3 -->
+
+                    <div class="complaint-card">
+
+                        <div class="card-image">
+                            <img src="AssetUmum/Kursi.jpeg" alt="Kursi belajar rusak">
+                        </div>
+
+                        <div class="card-content">
+
+                            <div class="card-top">
+                                <small>PGD-2025-0143</small>
+                                <span class="status completed">
+                                    ✓ Selesai
+                                </span>
+                            </div>
+
+                            <h3>Kursi Belajar Perlu Diganti</h3>
+
+                            <p class="location">
+                                ◉ Gedung Kuliah Bersama, Ruang 1.05
+                            </p>
+
+                            <div class="card-footer">
+                                <span>▢ 9 Mei 2025</span>
+                                <a href="#">Lihat Detail ›</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 4 -->
+
+                    <div class="complaint-card">
+
+                        <div class="card-image">
+                            <img src="AssetUmum/Lampu.jpeg" alt="Lampu koridor">
+                        </div>
+
+                        <div class="card-content">
+
+                            <div class="card-top">
+                                <small>PGD-2025-0139</small>
+                                <span class="status processing">
+                                    ⚙ Diproses
+                                </span>
+                            </div>
+
+                            <h3>Lampu Koridor Mati</h3>
+
+                            <p class="location">
+                                ◉ Gedung Rektorat, Lantai 3
+                            </p>
+
+                            <div class="card-footer">
+                                <span>▢ 8 Mei 2025</span>
+                                <a href="#">Lihat Detail ›</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD 5 -->
+
+                    <div class="complaint-card">
+
+                        <div class="card-image">
+                            <img src="AssetUmum/AC.jpeg" alt="AC ruang kuliah">
+                        </div>
+
+                        <div class="card-content">
+
+                            <div class="card-top">
+                                <small>PGD-2025-0135</small>
+                                <span class="status waiting">
+                                    ◷ Menunggu
+                                </span>
+                            </div>
+
+                            <h3>AC Ruang Kuliah Tidak Dingin</h3>
+
+                            <p class="location">
+                                ◉ Gedung Fakultas Teknik, Ruang 2.04
+                            </p>
+
+                            <div class="card-footer">
+                                <span>▢ 7 Mei 2025</span>
+                                <a href="#">Lihat Detail ›</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CARA KERJA ================= -->
+
+        <section class="how-it-works">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="section-label">
+                        CARA KERJA
+                    </span>
+
+                    <h2>Mudah Melapor, Mudah Memantau</h2>
+
+                    <p>
+                        Tiga langkah sederhana untuk membantu kami
+                        menjaga kualitas fasilitas kampus.
+                    </p>
+
+                </div>
+
+
+                <div class="steps-grid">
+
+                    <div class="step-card">
+                        <div class="step-heading">
+                            <img src="../AssetUmum/Icon1.png" alt="Icon Formulir" class="step-icon">
+                            <span class="step-number">1</span>
+                        </div>
+                        <h3>Sampaikan Pengaduan</h3>
+                        <p>
+                            Isi formulir, tentukan lokasi, dan unggah foto
+                            fasilitas yang bermasalah.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-heading">
+                            <div class="step-icon" aria-hidden="true">⚙︎</div>
+                            <span class="step-number">2</span>
+                        </div>
+                        <h3>Tim Kami Menindaklanjuti</h3>
+                        <p>
+                            Laporan diverifikasi dan diteruskan kepada
+                            unit terkait untuk ditangani.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-heading">
+                            <div class="step-icon" aria-hidden="true">✓</div>
+                            <span class="step-number">3</span>
+                        </div>
+                        <h3>Pantau Hingga Selesai</h3>
+                        <p>
+                            Dapatkan pembaruan status secara transparan
+                            sampai perbaikan selesai.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <section class="footer-contact" aria-labelledby="footerContactTitle">
+                <h2 id="footerContactTitle">Hubungi Kami</h2>
+
+                <div class="footer-contact-list">
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                        <span>Gedung Rektorat, Lantai 1</span>
+                    </div>
+
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m3 7 9 6 9-6"/>
+                        </svg>
+                        <span>sifas@kampus.ac.id</span>
+                    </div>
+
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z"/>
+                        </svg>
+                        <span>(021) 555-0188</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="footer-bottom">
+                <p>© 2026 SIFAS. Universitas Islam Negeri Alauddin Makassar.</p>
+                <p>Dikelola oleh Direktorat Sarana &amp; Prasarana.</p>
+            </div>
+
+        </footer>
+
+        <script src="navigation.js"></script>
+        <script src="script.js"></script>
+    </body>
+    </html>
